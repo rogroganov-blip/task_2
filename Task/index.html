@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Пример сайта</title>
+  <style>
+        @font-face {
+  font-family: "MyFont";
+  src: url("fonts/5kaSansDesign-Regular.otf") format("woff2"),
+       url("fonts/5kaSansDesign-Black.otf") format("woff");
+}
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    b {
+      font-size: 43px;
+      margin-top: 200px;
+    }
+    .t {
+      font-size: 44px;
+      margin-top: 100px;
+      line-height: 1.4;
+    }
+    body {
+  font-family: "MyFont", sans-serif;
+      height: 100vh;
+      background: #f5f5f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+              overflow-y: hidden; /* запрет вертикального */
+  overflow-x: hidden;
+    }
+
+    .main {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      height: 100vh;
+      width: 100%;
+      padding: 20px;
+     
+      gap: 20px;
+      overflow-y: auto;
+    }
+
+    .block {
+      position: relative;
+      width: 90%;
+      border-radius: 15px;
+      padding: 50px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      background: #fff;
+      flex-shrink: 0;
+    }
+
+    .block_2 {
+      position: relative;
+      bottom: 0%;
+      width: 90%;
+      height: 70%;
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      background: #fff;
+      flex-shrink: 0;
+text-align: center;
+justify-content: center;
+align-items: center;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .block p {
+      font-size: 24px;
+    }
+
+    .block.green {
+      background: #02923A;
+      color: white;
+    }
+
+    .block img {
+      max-width: 400px;
+      margin-bottom: 15px;
+    }
+
+    button {
+      padding: 20px;
+      width: 90%;
+      height: 120px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .play-btn {
+      font-size: 34px;
+      background: #575756;
+      color: #fff;
+      margin-top: auto; /* кнопка всегда у нижнего края */
+    }
+
+    .ok-btn {
+        height: 80px;
+              width: 40%;
+      font-size: 20px;
+      background: #575756; /* такой же цвет, как у кнопки "Играть" */
+      color: #ffffff;
+      margin-top: 15px;
+      padding: 15px 20px;
+    }
+
+    .mini-block {
+      position: absolute;
+      bottom: 0%;
+      background: #ffffff; /* фон как у кнопки "Играть" */
+      color: #000000;
+      padding: 20px;
+      border-radius: 15px;
+      width: 80%;
+      font-size: 22px;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+      flex-shrink: 0;
+    }
+    .d{
+      font-weight: bold;
+    }
+    .g{
+      color: #02923A;
+        text-decoration: underline;
+    }
+    #root {
+    height: 100%;
+}
+@media (min-width: 450px) {
+    .PxtAZ {
+        padding: 20px;
+    }
+}
+@media screen and (max-height: 730px) {
+  .middle-block {
+    aspect-ratio: 3.8 / 4; /* сделаем более квадратной, чтобы влезло */
+    transform: scale(0.8); /* уменьшаем всю сцену */
+padding: 20px;
+    width: 100%;
+    bottom: 100px;
+  }
+.bottom-block{
+bottom: 190px;
+}
+  .card {
+    width: calc(21.9% - 8px);
+    padding: 6px;
+  }
+
+  .card-img {
+    width: 28px;
+  }
+
+  .cards-buttons {
+    margin-top: 20px;
+  }
+
+}
+@media screen and (max-height: 620px) {
+  .middle-block {
+    aspect-ratio: 3.8 / 4; /* сделаем более квадратной, чтобы влезло */
+    transform: scale(0.6); /* уменьшаем всю сцену */
+padding: 20px;
+    width: 100%;
+    bottom: 130px;
+  }
+.bottom-block{
+bottom: 280px;
+}
+  .card {
+    width: calc(21.9% - 8px);
+    padding: 6px;
+  }
+
+  .card-img {
+    width: 28px;
+  }
+
+  .cards-buttons {
+    margin-top: 20px;
+  }
+
+}
+.PxtAZ {
+    width: 100%;
+    height: 100%;
+}
+.fdrUrZ {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+@media (min-width: 450px) {
+    .egIWzW {
+        overflow: hidden;
+        border: 2px solid rgb(0, 0, 0);
+        border-radius: 10px;
+        box-sizing: content-box;
+    }
+}
+
+.egIWzW {
+    position: relative;
+    overflow-x: hidden;
+    width: 100%;
+    height: 100%;
+    transform: translate(0px, 0px);
+}
+  </style>
+</head>
+<body>
+  <div id="root">
+    <div class="sc-eGgGjL PxtAZ">
+      <div class="sc-fnpiog fdrUrZ">
+<div class="sc-lkDHyp egIWzW">
+
+  <div class="main">
+    <!-- Первый блок -->
+    <div class="block green">
+      <img src="img/1.png" alt="Логотип">
+      <p><strong class="d">«Пятёрочка»</strong> — не просто магазин, а цифровая революция в ритейле! Здесь ИИ управляет поставками, роботы трудятся на складах, <br> а покупатели совершают покупки без помощи кассиров.</p>
+    </div>
+
+    <!-- Второй блок -->
+    <div class="block_2">
+      <p><b>Теперь ты — новый цифровой управляющий, а в твоих руках — технологии будущего.</b></p>
+      <p class="t">Внедри их в разные зоны и создай <br> суперэффективную схему магазина. <br> Чем круче решения, <br> тем выше твой шанс участвовать в розыгрыше призов!</p>
+<button class="play-btn" onclick="ym(103834904,'reachGoal','start'); location.href='play.html';">Играть</button>
+
+    </div>
+
+    <!-- Мини-блок -->
+<div class="mini-block" id="cookie-block">
+  <p>Пользуясь нашим сайтом, ты соглашаешься  <br>с тем, что <strong class="g">мы используем cookies</strong></p>
+  <button class="ok-btn" onclick="acceptCookies()">Окей</button>
+</div>
+
+    </div>
+  </div>
+  </div>  
+  </div>
+</div>
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+  const cookieBlock = document.getElementById("cookie-block");
+
+  // Проверяем, нажал ли пользователь "Окей"
+  if (localStorage.getItem("cookiesAccepted") === "true") {
+    cookieBlock.style.display = "none"; // скрываем блок
+  }
+});
+
+function acceptCookies() {
+  localStorage.setItem("cookiesAccepted", "true"); // сохраняем факт согласия
+  document.getElementById("cookie-block").style.display = "none"; // скрываем блок
+}
+    function R(){
+      const div = document.querySelector(".mini-block");
+    const cli = document.querySelector(".ok-btn");
+    div.style.display = "none"
+    }
+  </script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=103834904', 'ym');
+
+    ym(103834904, 'init', {ssr:true, webvisor:true, clickmap:true, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/103834904" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+</body>
+</html>
